@@ -1,5 +1,5 @@
 (function () {
-  var PHONE = '447902163328';
+  var PHONE = '6282329176838';
   var MSG = {
     ar: 'مرحباً رحلة بالي، أرغب بالتخطيط لرحلة إلى بالي.\nالتواريخ: \nعدد المسافرين: \nنوع الرحلة (عائلة / زوجين / أصدقاء): ',
     en: 'Hi Rihla Bali, I’d love to plan a trip to Bali.\nDates: \nHow many of us: \nTrip type (family / couple / friends): '
